@@ -1,0 +1,18 @@
+PWA [
+  [ 'nobitex-v7918-shell-v1' ],
+  [
+    'http://127.0.0.1:8765/',
+    'http://127.0.0.1:8765/index.html',
+    'http://127.0.0.1:8765/mobile-index.html',
+    'http://127.0.0.1:8765/manifest.webmanifest',
+    'http://127.0.0.1:8765/icon.svg',
+    'http://127.0.0.1:8765/native-bridge.js',
+    'http://127.0.0.1:8765/nobitex-account.js',
+    'http://127.0.0.1:8765/vendor-lightweight-charts.js',
+    'http://127.0.0.1:8765/trading-session-core.js',
+    'http://127.0.0.1:8765/app.js',
+    'http://127.0.0.1:8765/pwa-register.js',
+    'http://127.0.0.1:8765/VERSION.txt'
+  ]
+]
+PASS offline mobile shell; actual app startup

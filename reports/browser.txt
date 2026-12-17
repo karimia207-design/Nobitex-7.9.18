@@ -1,0 +1,25 @@
+v7.9.18 Chromium, instrumented chart and level components; captured BTCUSDT history, simulated failures and recovery.
+index.html [
+  [ 'rgb(255, 191, 96)', 'rgb(255, 191, 96)', 'rgb(255, 191, 96)' ],
+  [ 'rgb(255, 147, 155)', 'rgb(255, 147, 155)', 'rgb(255, 147, 155)' ],
+  [ 'rgb(101, 233, 171)', 'rgb(101, 233, 171)', 'rgb(101, 233, 171)' ]
+] [
+  '1h • 160 کندل • والکس',
+  'BTCUSDT • والکس • فقط برای مشاهده؛ قیمت و حجم این بازار در سیگنال، سطوح معامله و بک‌تست نوبیتکس استفاده نمی‌شود.',
+  [],
+  7
+]
+index.html second feed 1h • 160 کندل • او‌ام‌پی‌فینکس
+index.html PASS both down, late-response protection, primary risk lines restored, no JS exceptions
+mobile-index.html [
+  [ 'rgb(255, 191, 96)', 'rgb(255, 191, 96)', 'rgb(255, 191, 96)' ],
+  [ 'rgb(255, 147, 155)', 'rgb(255, 147, 155)', 'rgb(255, 147, 155)' ],
+  [ 'rgb(101, 233, 171)', 'rgb(101, 233, 171)', 'rgb(101, 233, 171)' ]
+] [
+  '1h • 160 کندل • والکس',
+  'BTCUSDT • والکس • فقط برای مشاهده؛ قیمت و حجم این بازار در سیگنال، سطوح معامله و بک‌تست نوبیتکس استفاده نمی‌شود.',
+  [],
+  7
+]
+mobile-index.html second feed 1h • 160 کندل • او‌ام‌پی‌فینکس
+mobile-index.html PASS both down, late-response protection, primary risk lines restored, no JS exceptions

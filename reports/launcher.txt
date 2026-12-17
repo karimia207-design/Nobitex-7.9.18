@@ -1,0 +1,6 @@
+v7.9.18 — local launcher, live samples from the test host, not an Iran connectivity test.
+GET /VERSION.txt -> 7.9.18
+For each auxiliary service: rejected wallet path, extra path parameter, absolute external URL and resolution=15 (HTTP 400). Short intervals use complete one-minute groups instead.
+Wallex: initial hourly BTCUSDT/SKLUSDT via localhost -> 502. Subsequent BTCUSDT hourly via localhost and two direct clients: 200, s=ok, 161 timestamps for each. Cause of the earlier 502 not established. Earlier SKLUSDT sample: 53 hourly bars, below 80.
+OMPFinex: BTCUSDT hourly via localhost -> 200, s=ok, 161 timestamps. SKLUSDT hourly -> 200 with s=error, Invalid symbol! (not a usable series).
+Browser replay excluded the open candle and rendered 160 closed bars from each BTC source. This does not guarantee market availability or geographic access.
